@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubham &amp; Manvi — Wedding Invitation</title>
+  <meta name="description" content="Shubham & Manvi invite you to their wedding on 2nd February 2027 at Majestic Palace, Nashik." />
+  <meta property="og:title" content="Shubham & Manvi — Wedding Invitation" />
+  <meta property="og:description" content="2nd February 2027 · Majestic Palace, Nashik" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=7" />
+</head>
+<body class="locked">
+
+  <!-- Background music: drop a file named music.mp3 next to this page -->
+  <audio id="bgm" src="music.mp3" loop preload="auto"></audio>
+  <button id="music-toggle" class="music-toggle" aria-label="Pause music" hidden>♪</button>
+
+  <!-- Opening gate -->
+  <div id="gate" class="gate" role="button" tabindex="0" aria-label="Open invitation">
+    <div class="gate-frame">
+      <p class="shloka">॥ श्री गणेशाय नमः ॥</p>
+      <div class="ganesha" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><use href="#om" /></svg>
+      </div>
+      <p class="gate-names">Shubham <span>&amp;</span> Manvi</p>
+      <p class="gate-date">02 · 02 · 2027</p>
+      <div class="gate-tap"><span>♪</span> Tap to open</div>
+    </div>
+  </div>
+
+  <!-- Marigold toran garland -->
+  <div class="toran" aria-hidden="true"></div>
+
+  <main>
+    <header class="hero section">
+      <p class="shloka small reveal">॥ श्री गणेशाय नमः ॥</p>
+      <p class="eyebrow reveal">Together with our families</p>
+      <h1 class="names reveal">Shubham <span class="amp">&amp;</span> Manvi</h1>
+      <div class="divider reveal"><span></span>✿<span></span></div>
+      <p class="invite-text reveal">
+        Invite you to join us as we begin a new chapter of togetherness &amp; love.
+        Do grace our wedding with your blessings and wishes.
+      </p>
+    </header>
+
+    <section class="section couple">
+      <h2 class="section-title reveal">The Couple</h2>
+      <div class="couple-row">
+        <div class="person reveal">
+          <div class="person-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg>
+          </div>
+          <p class="person-name">Shubham</p>
+          <p class="person-mark mono" aria-hidden="true">{ ♥ }</p>
+        </div>
+        <div class="couple-amp reveal" aria-hidden="true">&amp;</div>
+        <div class="person reveal">
+          <div class="person-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 3v5a5 5 0 0 0 10 0V3M10 13v2a5 5 0 0 0 10 0v-3"/><circle cx="20" cy="10" r="2"/></svg>
+          </div>
+          <p class="person-name">Manvi</p>
+          <svg class="person-mark beat" viewBox="0 0 60 16" aria-hidden="true"><path d="M0 8 H20 l4 -6 l5 12 l4 -10 l3 4 H60"/></svg>
+        </div>
+      </div>
+      <svg class="pulse reveal" viewBox="0 0 320 60" aria-hidden="true">
+        <path d="M0 30 H120 l8 -10 l8 20 l10 -36 l10 46 l8 -20 H182 c6 0 10 -14 18 -14 c8 0 10 10 10 10 c0 0 2 -10 10 -10 c8 0 12 14 0 26 l-10 10 l-10 -10 c-4 -4 -6 -8 -6 -12 M200 30 H320"/>
+      </svg>
+      <p class="couple-line reveal">One heals, one builds — together, a new beginning.</p>
+    </section>
+
+    <section class="section save-date">
+      <h2 class="section-title reveal">Save the Date</h2>
+      <button id="surprise" class="date-arch reveal" aria-label="Tuesday 2 February 2027, 6 PM onwards. Tap for a little surprise">
+        <span class="w">Tuesday</span>
+        <span class="d">02</span>
+        <span class="m">February</span>
+        <span class="y">2027</span>
+        <span class="t">6 PM onwards</span>
+      </button>
+      <p class="hint reveal">Tap the card — a little surprise ✨</p>
+      <p id="surprise-msg" class="surprise-msg" aria-live="polite"></p>
+
+      <div class="cal reveal" aria-label="February 2027 calendar: Haldi and Sangeet on the 1st, Wedding on the 2nd">
+        <div class="cal-head">February 2027</div>
+        <div class="cal-grid" aria-hidden="true">
+          <span class="dow">M</span><span class="dow">T</span><span class="dow">W</span><span class="dow">T</span><span class="dow">F</span><span class="dow">S</span><span class="dow">S</span>
+          <span class="c-haldi">1</span><span class="c-wed">2</span><span class="">3</span><span class="">4</span><span class="">5</span><span class="">6</span><span class="">7</span><span class="">8</span><span class="">9</span><span class="">10</span><span class="">11</span><span class="">12</span><span class="">13</span><span class="">14</span><span class="">15</span><span class="">16</span><span class="">17</span><span class="">18</span><span class="">19</span><span class="">20</span><span class="">21</span><span class="">22</span><span class="">23</span><span class="">24</span><span class="">25</span><span class="">26</span><span class="">27</span><span class="">28</span>
+        </div>
+        <div class="cal-legend"><span><i class="lg-haldi"></i>Haldi · Sangeet</span><span><i class="lg-wed"></i>Wedding</span></div>
+      </div>
+
+      <h3 class="countdown-title reveal">Until Forever</h3>
+      <div id="countdown" class="countdown reveal">
+        <div><span id="cd-days">0</span><small>Days</small></div>
+        <div><span id="cd-hours">00</span><small>Hours</small></div>
+        <div><span id="cd-mins">00</span><small>Minutes</small></div>
+        <div><span id="cd-secs">00</span><small>Seconds</small></div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <h2 class="section-title reveal">The Celebrations</h2>
+      <div class="events">
+        <article class="event haldi reveal">
+          <div class="event-icon" aria-hidden="true">🌼</div>
+          <h3>Haldi</h3>
+          <p class="event-date">Monday, 1st February 2027</p>
+          <p class="event-time">5:00 PM onwards</p>
+        </article>
+        <article class="event sangeet reveal">
+          <div class="event-icon" aria-hidden="true">🎶</div>
+          <h3>Sangeet</h3>
+          <p class="event-date">Monday, 1st February 2027</p>
+          <p class="event-time">9:00 PM onwards</p>
+        </article>
+        <article class="event wedding reveal">
+          <div class="event-icon" aria-hidden="true">🪔</div>
+          <h3>Wedding</h3>
+          <p class="event-date">Tuesday, 2nd February 2027</p>
+          <p class="event-time">6:00 PM onwards</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title reveal">Where to Be</h2>
+      <div class="venue reveal">
+        <p class="venue-sub">Haldi · Sangeet · Wedding — all celebrations at</p>
+        <p class="venue-name">Majestic Palace</p>
+        <p class="venue-addr">Nandur–Jatra Link Road, Nandur Naka<br />Nashik, Maharashtra</p>
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4647.470962973486!2d73.8421928752293!3d19.999267781404853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bddc17c281bfbd3%3A0xd7c195a5b11c57b7!2sMajestic%20Palace%2Clawns%20%26%20AC%20Banquet%20Hall!5e0!3m2!1sen!2sin!4v1797766169960!5m2!1sen!2sin"
+            title="Map showing Majestic Palace, Nashik"
+            allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=Majestic+Palace+lawns+%26+AC+Banquet+Hall+Nashik">Get Directions</a>
+      </div>
+    </section>
+
+    <section id="gallery-section" class="section alt" hidden>
+      <h2 class="section-title reveal">Glimpses of Us</h2>
+      <div class="gallery reveal">
+        <div id="slides" class="slides"></div>
+        <button class="nav-btn prev" aria-label="Previous photo">❮</button>
+        <button class="nav-btn next" aria-label="Next photo">❯</button>
+        <div id="dots" class="dots"></div>
+      </div>
+    </section>
+
+    <section id="rsvp" class="section">
+      <h2 class="section-title reveal">Join Us</h2>
+      <p class="section-sub reveal">Kindly let us know if you'll be there</p>
+      <form id="rsvp-form" class="rsvp reveal" novalidate>
+        <div class="choice">
+          <button type="button" class="choice-btn" data-value="yes">Joyfully attending</button>
+          <button type="button" class="choice-btn" data-value="no">Sending blessings</button>
+        </div>
+        <label>Your name
+          <input type="text" name="name" autocomplete="name" maxlength="100" required />
+        </label>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <div class="guests" id="guests-row">
+          <span>Number of guests</span>
+          <div class="stepper">
+            <button type="button" id="minus" aria-label="Fewer guests">−</button>
+            <output id="guest-count">1</output>
+            <button type="button" id="plus" aria-label="More guests">+</button>
+          </div>
+        </div>
+        <p id="rsvp-error" class="error" role="alert"></p>
+        <button type="submit" class="btn">Confirm</button>
+      </form>
+      <div id="rsvp-thanks" class="thanks" hidden>
+        <p class="thanks-title">Thank you!</p>
+        <p id="rsvp-thanks-msg"></p>
+        <a id="rsvp-whatsapp" class="btn wa-btn" target="_blank" rel="noopener" hidden>Send wishes on WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-with">With love &amp; blessings</p>
+    <p class="footer-names">Shubham &amp; Manvi</p>
+    <div class="hashtag">
+      <p class="hashtag-label">Share your moments with us</p>
+      <button id="hashtag" class="hashtag-btn" aria-label="Copy hashtag #ShubManVivah">#ShubManVivah</button>
+      <p id="hashtag-msg" class="hashtag-msg" aria-live="polite"></p>
+    </div>
+    <p class="footer-family">RSVP · Tambere &amp; Madkam Family</p>
+    <p class="footer-credit">&lt;/&gt; designed &amp; coded by the groom</p>
+  </footer>
+
+  <!-- Decorative Om symbol -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="om" viewBox="0 0 100 100">
+      <text x="50" y="72" text-anchor="middle" font-size="70" font-family="'Tiro Devanagari Marathi', serif" fill="currentColor">ॐ</text>
+    </symbol>
+  </svg>
+
+  <script src="script.js?v=7"></script>
+</body>
+</html>
